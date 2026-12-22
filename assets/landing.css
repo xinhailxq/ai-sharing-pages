@@ -28,3 +28,19 @@ a{color:inherit}.container{width:min(1120px,calc(100% - 32px));margin:auto}.nav{
 .casbin-arrow{font:700 10px ui-monospace,SFMono-Regular,monospace;color:#a3ceab}
 .casbin-allow{border-radius:8px;background:#254030;padding:11px;color:#c8ff6b;font:800 12px ui-monospace,SFMono-Regular,monospace}
 @media(max-width:480px){.casbin-stack{width:92%}.casbin-rule{padding:10px 9px}.casbin-rule b,.casbin-rule span{font-size:9px}}
+
+/* Topic 04 · Reading Room AI */
+.coding-card{border-color:rgba(131,235,206,.46)}
+.coding-card:hover,.coding-card:focus-visible{border-color:#83ebce}
+.coding-card:focus-visible{outline:2px solid #ffd089;outline-offset:4px}
+.coding-card .tag{color:#ffd089}
+.coding-card .mcp-locale-note{color:#83ebce}
+.coding-card h2{text-wrap:balance;line-height:1.15}
+.coding-visual{place-items:end start;container-type:inline-size;min-width:0;padding:0;border-color:rgba(131,235,206,.24);background:linear-gradient(16deg,#020f18 0%,rgba(2,15,24,.88) 15%,transparent 44%),url("./rr-sea.png") right center/115% auto no-repeat,#021117}
+.coding-visual::before,.coding-visual::after{display:none}
+.coding-count{margin:6%;color:#83ebce;font:600 clamp(20px,7cqw,38px)/1 ui-monospace,Consolas,monospace;white-space:nowrap;letter-spacing:-.05em}
+.coding-count small{display:block;margin-bottom:9px;color:#e5f7f3;font:700 10px/1.2 ui-monospace,Consolas,monospace;letter-spacing:.2em}
+.coding-count b{font-weight:400;font-size:.8em}
+.coding-count strong{color:#ffd089}
+@media(max-width:780px){.coding-card{grid-template-columns:minmax(0,1fr)}.coding-visual{aspect-ratio:1.6;width:100%;min-height:0}}
+@media(prefers-reduced-motion:reduce){.coding-card,.coding-card:hover{transition:none;transform:none}}
