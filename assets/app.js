@@ -31,6 +31,12 @@ function renderLanding() {
     'en': ['Casbin: From RBAC to ABAC — Authorization That Evolves','Explore models and the Enforcer through a self-contained ACL, RBAC, ABAC and tenant-scoped policy lab.','English · Interactive policy lab']
   }[lang];
   const casbinCard = `<a class="card casbin-card" href="${casbinHref}" hreflang="${lang}"><div><span class="tag">Topic 03 · UNDERSTANDING CASBIN</span><h2>${casbinCopy[0]}</h2><p>${casbinCopy[1]}</p><span class="mcp-locale-note">${casbinCopy[2]}</span></div><div class="visual casbin-visual" aria-hidden="true"><div class="casbin-stack"><div class="casbin-rule"><b>REQUEST</b><span>sub / obj / act</span></div><div class="casbin-arrow">↓ POLICY + MATCHER</div><div class="casbin-rule"><b>ENFORCER</b><span>ACL · RBAC · ABAC</span></div><div class="casbin-allow">ALLOW ✓ &nbsp; / &nbsp; DENY ×</div></div></div></a>`;
+  const codingCopy = {
+    'zh-CN': ['AI Coding 实战：从一句需求到生产环境','拆开 Reading Room AI 的运行架构，理解数据库、云端成本与 CI/CD。用一张图看清人和 AI 如何持续交付产品。','简体中文 · 离线工程实战'],
+    'zh-TW': ['AI Coding 實戰：從一句需求到正式環境','拆解 Reading Room AI 的執行架構、資料庫、雲端成本與 CI/CD。用一張圖看懂人和 AI 如何持續交付產品。','繁體中文 · 離線工程實戰'],
+    'en': ['AI Coding in Practice: From One Request to Production','Explore the architecture, storage, costs and CI/CD behind Reading Room AI. Follow a feature from a conversation through review and release.','English · Offline engineering workshop']
+  }[lang];
+  const codingCard = `<a class="card coding-card" href="./ai-coding/index.html" hreflang="${lang}"><div><span class="tag">Topic 04 · AI CODING</span><h2>${codingCopy[0]}</h2><p>${codingCopy[1]}</p><span class="mcp-locale-note">${codingCopy[2]}</span></div><div class="visual coding-visual" aria-hidden="true"><div class="coding-count"><small>READING ROOM AI</small>Git <b>→</b> CI <b>→</b> <strong>Run</strong></div></div></a>`;
   document.body.className = 'landing';
   app.innerHTML = `<div class="container">
     <header class="nav">
@@ -39,7 +45,7 @@ function renderLanding() {
     </header>
     <main>
       <section class="hero"><span class="eyebrow">PUBLIC KNOWLEDGE &amp; PRACTICE</span><h1>${d.hero}</h1><p>${d.intro}</p></section>
-      <section class="topics"><h2 class="section-title">${d.topics}</h2><a class="card" href="${config.topicHref}"><div><span class="tag">Topic 01 · ChatGPT Products</span><h2>${d.title}</h2><p>${d.summary}</p></div><div class="visual"><div class="trio"><div class="pill">Chat</div><div class="pill">Work</div><div class="pill">Codex</div></div></div></a>${mcpCard}${v3Card}${casbinCard}</section>
+      <section class="topics"><h2 class="section-title">${d.topics}</h2><a class="card" href="${config.topicHref}"><div><span class="tag">Topic 01 · ChatGPT Products</span><h2>${d.title}</h2><p>${d.summary}</p></div><div class="visual"><div class="trio"><div class="pill">Chat</div><div class="pill">Work</div><div class="pill">Codex</div></div></div></a>${mcpCard}${v3Card}${casbinCard}${codingCard}</section>
     </main>
     <footer>AI Sharing · Maintained by xinhailxq</footer>
   </div>`;
